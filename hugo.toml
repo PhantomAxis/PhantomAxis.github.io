@@ -1,0 +1,33 @@
+baseURL = 'https://phantomaxis.github.io/'
+locale = 'en-us'
+title = 'PhantomAxis'
+theme = 'PaperMod'
+
+enableRobotsTXT = true
+
+[params]
+  env = 'production'
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
+  ShowPostNavLinks = true
+
+# From Hugo's GitHub Pages guide: keep processed images in the cache dir
+# so the Actions workflow can cache them between runs.
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
+
+[menu]
+  [[menu.main]]
+    name = 'Posts'
+    pageRef = '/posts'
+    weight = 10
+  [[menu.main]]
+    name = 'Tags'
+    pageRef = '/tags'
+    weight = 20
+  [[menu.main]]
+    name = 'About'
+    pageRef = '/about'
+    weight = 30
