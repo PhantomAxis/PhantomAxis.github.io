@@ -2,3 +2,7 @@
 public/
 resources/
 .hugo_build.lock
+
+# Session notes: kept on this machine only
+STATE.md
+SESSION_LOG.md
