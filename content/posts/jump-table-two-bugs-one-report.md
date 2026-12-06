@@ -93,7 +93,7 @@ $2 = 0xffffffffffff0005
 
 si_code 1 is `SEGV_MAPERR`, "address not mapped to object" (`/usr/include/asm-generic/siginfo.h:227`). `0x800403028` isn't in any mapping. It crashed on the slot read (`mov rdx,[rcx]`), not on the `lea` before it, because `lea` only computes an address and never touches memory. And it never reached the jump.
 
-A page fault tells you the bad address because the CPU saves it (in the CR2 register) and the kernel reads it from there: `read_cr2()` ([`arch/x86/mm/fault.c:1497`](https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/tree/arch/x86/mm/fault.c?h=v7.3.4#n1497), v7.3.4). That line also has a FRED branch; my CPU has no `fred` flag in `/proc/cpuinfo`, so `read_cr2()` is what runs.
+A page fault tells you the bad address because the CPU saves it (in the CR2 register) and the kernel reads it from there: `read_cr2()` ([`arch/x86/mm/fault.c:1497`](https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/tree/arch/x86/mm/fault.c?h=v7.3.4#n1497), v7.3.4).
 
 ## Runs 2 and 3: two bugs, one report
 
