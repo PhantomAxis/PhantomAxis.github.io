@@ -1,6 +1,6 @@
 baseURL = 'https://phantomaxis.github.io/'
 locale = 'en-us'
-title = 'PhantomAxis'
+title = 'Phantom'
 theme = 'PaperMod'
 
 enableRobotsTXT = true
