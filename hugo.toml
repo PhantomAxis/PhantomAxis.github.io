@@ -7,10 +7,25 @@ enableRobotsTXT = true
 
 [params]
   env = 'production'
+  description = 'CS undergrad looking for a security internship. Projects and experiments in low-level systems and security.'
+  mainSections = ['posts']
   defaultTheme = 'auto'
   ShowReadingTime = true
   ShowCodeCopyButtons = true
   ShowPostNavLinks = true
+
+  # Intro shown above the latest posts on the home page
+  [params.homeInfoParams]
+    Title = 'Phantom'
+    Content = '''
+I'm a CS undergrad in India, graduating in 2028. I like low-level systems and web security.
+
+I'm building [Achilles](/projects/#achilles), a Rust tool for running recon tools under a bug bounty program's rules. I also write up experiments with real commands and real output.
+
+**I'm looking for a security internship.**
+
+[Projects](/projects/) · [Posts](/posts/) · [GitHub](https://github.com/PhantomAxis) · [Contact](/about/)
+'''
 
 # From Hugo's GitHub Pages guide: keep processed images in the cache dir
 # so the Actions workflow can cache them between runs.
@@ -20,12 +35,12 @@ enableRobotsTXT = true
 
 [menu]
   [[menu.main]]
-    name = 'Posts'
-    pageRef = '/posts'
+    name = 'Projects'
+    pageRef = '/projects'
     weight = 10
   [[menu.main]]
-    name = 'Tags'
-    pageRef = '/tags'
+    name = 'Posts'
+    pageRef = '/posts'
     weight = 20
   [[menu.main]]
     name = 'About'
